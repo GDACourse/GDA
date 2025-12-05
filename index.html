@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GDA नर्सिंग कोर्स (जनरल ड्युटी असिस्टंट) | GMBS मार्फत मोफत प्रशिक्षण</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles and Marathi font configuration */
+        :root {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Setting a default soothing color scheme for healthcare (Teal/Green) */
+        .primary-color { background-color: #008080; } /* Dark Teal/Teal Green */
+        .primary-color-hover { background-color: #006666; }
+        .text-primary { color: #008080; }
+        .bg-primary-light { background-color: #e6ffff; } /* Very Light Teal */
+        
+        /* Smooth scrolling for single-page application */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Class for the hero section background (Re-added for visual appeal) */
+        .hero-section {
+            background-color: #008080;
+            background-image: linear-gradient(135deg, #008080 0%, #00a8a8 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- 1. Navigation/Header Section (Sticky) -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2">
+                <!-- Icon: Heart/Medical Cross -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-primary" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15h-1v-4H8V7h2v4h1V7h2v10h-2v-4z"/>
+                </svg>
+                <span class="text-xl font-bold text-gray-900">GMBS | GDA कोर्स</span>
+            </a>
+            <!-- Desktop Navigation Links (Hidden on small screens) -->
+            <div class="hidden lg:flex space-x-6 font-medium items-center">
+                <a href="#overview" class="text-gray-600 hover:text-primary transition duration-300">GDA म्हणजे काय?</a>
+                <a href="#eligibility" class="text-gray-600 hover:text-primary transition duration-300">पात्रता</a>
+                <a href="#training" class="text-gray-600 hover:text-primary transition duration-300">प्रशिक्षण</a>
+                <a href="#fees" class="text-gray-600 hover:text-primary transition duration-300">मोफत कोर्स</a>
+                <a href="#contact" class="px-4 py-2 primary-color text-white rounded-lg shadow-md hover:shadow-lg transition duration-300 transform hover:scale-105 primary-color-hover">मोफत नोंदणी</a>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button id="menu-button" class="lg:hidden p-2 rounded-lg text-primary hover:bg-gray-100 transition duration-150" aria-label="Toggle menu">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu (Initially Hidden) -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white shadow-xl">
+            <a href="#overview" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 transition duration-150">GDA म्हणजे काय?</a>
+            <a href="#eligibility" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 transition duration-150">पात्रता</a>
+            <a href="#training" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 transition duration-150">प्रशिक्षण</a>
+            <a href="#fees" class="block px-4 py-3 text-gray-700 hover:bg-gray-100 transition duration-150">मोफत कोर्स</a>
+            <a href="#contact" class="block px-4 py-3 primary-color text-white text-center hover:bg-opacity-90 transition duration-150 primary-color-hover">मोफत नोंदणी करा</a>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section (Call to Action) - Image replaced with abstract graphic -->
+    <section class="hero-section text-white py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-8 items-center">
+                
+                <!-- Abstract Graphics Column (Replaced Image) -->
+                <div class="flex justify-center lg:justify-start order-2 lg:order-1 relative">
+                    <div class="p-8 bg-white/20 backdrop-blur-sm rounded-3xl shadow-2xl border-2 border-white/50 space-y-4 w-full max-w-sm">
+                        <!-- Main Icon: Graduation/Career -->
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto text-yellow-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                        <p class="text-2xl font-bold text-center">उज्ज्वल करिअरची सुरुवात</p>
+                        
+                        <!-- Icon Cluster -->
+                        <div class="flex justify-around pt-4 pb-2">
+                            <!-- Medical Cross -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-white" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 10h-4V6h-4v4H6v4h4v4h4v-4h4v-4z"/>
+                            </svg>
+                            <!-- Graduation Cap -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-white" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 3L1 9l11 6 9-4.99V17h2V9l-11-6zm0 13l-9 4.99V22h18v-2.01L12 16z"/>
+                            </svg>
+                            <!-- Placement/Job -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-white" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20 6h-3V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zM9 4h6v2H9V4zm11 15H4V8h16v11z"/>
+                            </svg>
+                        </div>
+                        <p class="text-sm text-center font-medium opacity-80 pt-2">शासकीय मान्यता | मोफत कोर्स | १००% प्लेसमेंट सपोर्ट</p>
+                    </div>
+                </div>
+                
+                <!-- Text Column -->
+                <div class="text-center lg:text-left pt-6 lg:pt-0 order-1 lg:order-2">
+                    <h1 class="text-4xl sm:text-5xl font-extrabold mb-4 leading-tight">
+                        GMBS मार्फत मुलींसाठी <span class="text-yellow-300">मोफत GDA नर्सिंग कोर्स!</span>
+                    </h1>
+                    <p class="text-lg sm:text-xl mb-8 opacity-90 font-semibold">
+                        (General Duty Assistant) - केंद्रीय शासनमान्य, आरोग्य सेवा क्षेत्रात उज्ज्वल करिअरची संधी.
+                    </p>
+                    <a href="#contact" class="inline-block bg-white text-primary font-bold py-3 px-8 rounded-full shadow-xl hover:bg-gray-100 transition duration-300 transform hover:scale-105">
+                        आजच मोफत नोंदणी करा
+                    </a>
+                    <p class="text-sm mt-3 opacity-70">सीट्स मर्यादित आहेत - त्वरित अर्ज करा!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. GDA Overview and Demand -->
+    <section id="overview" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-primary mb-12">GDA म्हणजे काय? आणि शासकीय मान्यता</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- GDA Definition -->
+                <div class="p-6 bg-primary-light rounded-xl border-t-4 border-primary shadow-lg col-span-1 md:col-span-2">
+                    <h3 class="text-2xl font-bold text-primary mb-3">General Duty Assistant (नर्सिंग सहाय्यक)</h3>
+                    <p class="text-gray-700 text-lg">GDA हा केंद्रीय शासनमान्य नर्सिंग सहाय्यक कोर्स आहे. या कोर्समध्ये रुग्णांची मूलभूत काळजी (Basic Patient Care), सहाय्यक वैद्यकीय कार्य (Assisting Doctors/Nurses) आणि वॉर्ड व्यवस्थापनाचे (Ward Management) प्रशिक्षण दिले जाते. <span class="font-semibold text-red-600">देशभरच्या हॉस्पिटल्समध्ये याची प्रचंड मागणी आहे.</span></p>
+                </div>
+
+                <!-- Certification Details -->
+                <div class="p-6 bg-gray-100 rounded-xl shadow-lg border-l-4 border-primary">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">शासकीय मान्यता</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-center"><span class="text-primary mr-2">&#10003;</span> केंद्र शासनमान्य HSSC (Health Sector Skill Council) अंतर्गत कोर्स.</li>
+                        <li class="flex items-center"><span class="text-primary mr-2">&#10003;</span> परीक्षा पास झाल्यावर Government Approved Skill Certificate.</li>
+                        <li class="flex items-center"><span class="text-primary mr-2">&#10003;</span> हे प्रमाणपत्र संपूर्ण भारतात सर्व हॉस्पिटलमध्ये वैध.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Eligibility and Fees Section -->
+    <section id="eligibility" class="py-16 md:py-24 bg-primary-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold text-primary mb-12">पात्रता आणि मोफत प्रशिक्षणाचा तपशील</h2>
+            
+            <div class="grid lg:grid-cols-2 gap-10 max-w-5xl mx-auto">
+                
+                <!-- Eligibility Card -->
+                <div class="bg-white p-8 rounded-xl shadow-2xl border-t-8 border-primary h-full">
+                    <h3 class="text-2xl font-bold mb-4 text-gray-900">पात्रता निकष (Eligibility)</h3>
+                    <div class="space-y-4 text-left">
+                        <div class="flex items-start p-3 bg-gray-50 rounded-lg">
+                            <span class="text-primary font-extrabold text-2xl mr-3">🎓</span>
+                            <div>
+                                <p class="font-semibold text-lg">शिक्षण:</p>
+                                <p class="text-gray-600">**12 वी पास** (Arts, Commerce, Science - कोणतीही शाखा).</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start p-3 bg-gray-50 rounded-lg">
+                            <span class="text-primary font-extrabold text-2xl mr-3">🎂</span>
+                            <div>
+                                <p class="font-semibold text-lg">वयोमर्यादा:</p>
+                                <p class="text-gray-600">**18 ते 45 वर्षे**.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start p-3 bg-gray-50 rounded-lg">
+                            <span class="text-primary font-extrabold text-2xl mr-3">👧</span>
+                            <div>
+                                <p class="font-semibold text-lg">उमेदवार:</p>
+                                <p class="text-gray-600">**फक्त महिला/मुलींसाठी** (ग्रामीण किंवा शहरी भागातील). पूर्व अनुभव आवश्यक नाही.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fees Card (The FREE Offer) -->
+                <div class="primary-color p-8 rounded-xl shadow-2xl border-b-8 border-white text-white h-full flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-3xl font-bold mb-4 text-yellow-300">फी संरचना (Fees Structure)</h3>
+                        <p class="text-lg mb-4 opacity-90">या कोर्सची मूळ किंमत (रेग्युलर फी) **₹20,000 ते ₹45,000** असते.</p>
+                    </div>
+                    
+                    <div class="p-4 bg-white text-primary rounded-lg shadow-lg">
+                        <p class="text-2xl font-extrabold">GMBS मार्फत: **₹0** (शून्य)!</p>
+                        <p class="text-base mt-2 font-medium">ग्रामीण व शहरी भागातील महिलांसाठी हा संपूर्ण कोर्स **पूर्णपणे मोफत** उपलब्ध आहे.</p>
+                    </div>
+                    <a href="#contact" class="mt-6 w-full text-center bg-yellow-300 text-gray-900 font-bold py-3 rounded-full shadow-lg hover:bg-yellow-400 transition transform hover:scale-105">
+                        मोफत प्रवेशासाठी अर्ज करा
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Training Pattern and Placement -->
+    <section id="training" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-primary mb-12">प्रशिक्षण आणि प्लेसमेंटची संपूर्ण माहिती</h2>
+            
+            <div class="grid md:grid-cols-2 gap-10 max-w-6xl mx-auto">
+                
+                <!-- Training Pattern Card -->
+                <div class="bg-gray-100 p-8 rounded-xl shadow-xl border-l-4 border-primary">
+                    <h3 class="text-2xl font-bold text-primary mb-4">प्रशिक्षण पद्धती (Course Structure)</h3>
+                    
+                    <div class="space-y-6">
+                        <!-- Step 1: Online Theory -->
+                        <div class="p-4 bg-white rounded-lg shadow-md border-b-2 border-gray-200">
+                            <h4 class="font-semibold text-lg text-gray-900 mb-1">**1. ऑनलाइन थिअरी ट्रेनिंग** (Online Training)</h4>
+                            <ul class="list-disc list-inside text-sm text-gray-600 ml-4">
+                                <li>प्रशिक्षित Nursing Faculty द्वारे मार्गदर्शन.</li>
+                                <li>Google Meet / Zoom द्वारे ऑनलाइन क्लासेस.</li>
+                                <li>Weekly Assessments आणि प्रगतीचे ट्रॅकिंग.</li>
+                            </ul>
+                        </div>
+                        <!-- Step 2: Practical Training -->
+                        <div class="p-4 bg-white rounded-lg shadow-md border-b-2 border-gray-200">
+                            <h4 class="font-semibold text-lg text-gray-900 mb-1">**2. ६ महिन्यांचे प्रॅक्टिकल ट्रेनिंग** (Hospital Tie-up)</h4>
+                            <ul class="list-disc list-inside text-sm text-gray-600 ml-4">
+                                <li>पॅनेल हॉस्पिटलमध्ये ऑन-फ्लोर (On-Floor) प्रत्यक्ष अनुभव.</li>
+                                <li>Ward, OPD, ICU Basic आणि Emergency Handling चे प्रशिक्षण.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Placement Card -->
+                <div class="primary-color p-8 rounded-xl shadow-xl text-white border-l-4 border-white">
+                    <h3 class="text-2xl font-bold mb-4">नोकरी आणि पगार (Placement & Salary)</h3>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <span class="text-yellow-300 font-extrabold text-2xl mr-3">💰</span>
+                            <div>
+                                <p class="font-semibold">**उत्कृष्ट पगार:**</p>
+                                <p class="text-sm opacity-90">सुरुवातीचा पगार **₹10,000 ते ₹18,000+** (शहराप्रमाणे).</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="text-yellow-300 font-extrabold text-2xl mr-3">✅</span>
+                            <div>
+                                <p class="font-semibold">**100% प्लेसमेंट सपोर्ट:**</p>
+                                <p class="text-sm opacity-90">परीक्षा पास झाल्यावर नोकरी मिळवण्यासाठी GMBS कडून पूर्ण मदत.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="text-yellow-300 font-extrabold text-2xl mr-3">🏥</span>
+                            <div>
+                                <p class="font-semibold">**नोकरीच्या संधी:**</p>
+                                <p class="text-sm opacity-90">Multi-Speciality Hospitals, Nursing Homes, Home-Care Services, Diagnostic Centers.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#contact" class="mt-6 inline-block bg-white text-primary font-bold py-3 px-6 rounded-full shadow-lg hover:bg-gray-100 transition duration-300">
+                        नोकरीच्या संधीसाठी अर्ज करा
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Call to Action/Contact Form -->
+    <section id="contact" class="py-16 md:py-24 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold text-primary mb-4">मोफत GDA कोर्ससाठी आजच अर्ज करा!</h2>
+            <p class="text-xl mb-10 text-gray-600">सीट मर्यादित आहेत. त्वरित नोंदणी करून तुमचे स्थान निश्चित करा.</p>
+            
+            <div class="max-w-lg mx-auto bg-white p-8 rounded-xl shadow-2xl border-t-4 border-primary">
+                <form action="#" method="POST" onsubmit="event.preventDefault(); showMessage();">
+                    <div class="space-y-4">
+                        <div>
+                            <input type="text" id="name" name="name" placeholder="तुमचे पूर्ण नाव (Candidate Name)" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary transition duration-200">
+                        </div>
+                        <div>
+                            <input type="tel" id="phone" name="phone" placeholder="मोबाईल नंबर (Mobile Number)" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary transition duration-200">
+                        </div>
+                        <div>
+                            <input type="text" id="city" name="city" placeholder="तुमचे शहर/गाव (City/Village)" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary transition duration-200">
+                        </div>
+                        <div>
+                             <select id="education" name="education" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary transition duration-200">
+                                <option value="" disabled selected>तुमची शैक्षणिक पात्रता निवडा</option>
+                                <option value="12th">12 वी पास</option>
+                                <option value="graduate">पदवीधर</option>
+                                <option value="other">इतर</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full primary-color text-white font-bold py-3 rounded-lg shadow-md hover:shadow-lg transition duration-300 transform hover:scale-[1.01] primary-color-hover">
+                            मोफत प्रशिक्षणासाठी अर्ज करा (Final Submit)
+                        </button>
+                    </div>
+                </form>
+                <!-- Message Box for Submission -->
+                <div id="submission-message" class="hidden mt-6 bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded-lg relative" role="alert">
+                    <strong class="font-bold">धन्यवाद!</strong>
+                    <span class="block sm:inline">तुमचा अर्ज यशस्वीरित्या सबमिट झाला आहे. लवकरच GMBS संस्थेकडून तुमच्याशी संपर्क साधला जाईल.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2025 GMBS संस्था. सर्व हक्क राखीव. | GDA Course (General Duty Assistant)</p>
+            <div class="mt-2 text-sm opacity-75">
+                <p>या कोर्ससाठी सरकारी योजना किंवा निधीचा लाभ घेतला जातो.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for mobile menu toggle
+        document.getElementById('menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Hide mobile menu after clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(item => {
+            item.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+
+        // Function to show submission message (since alert() is forbidden)
+        function showMessage() {
+            const messageBox = document.getElementById('submission-message');
+            
+            // Reset form fields
+            document.getElementById('name').value = '';
+            document.getElementById('phone').value = '';
+            document.getElementById('city').value = '';
+            document.getElementById('education').value = ''; 
+            
+            messageBox.classList.remove('hidden');
+            
+            // Optional: Hide the message after 8 seconds
+            setTimeout(() => {
+                messageBox.classList.add('hidden');
+            }, 8000);
+        }
+    </script>
+</body>
+</html>
